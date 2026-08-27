@@ -127,6 +127,7 @@ MIT License - Free to use for educational and authorized security testing purpos
 - [OWASP Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 - [CIDER Security - Top 10 CI/CD Security Risks](https://www.cidersecurity.io/top-10-ci-cd-security-risks/)
 - [HackTricks](https://book.hacktricks.xyz/)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, orchestrating 80+ offensive tools as an MCP host with proof of exploitation and a local privacy gateway (the LLM never sees real IPs or credentials).
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
 
 ---
